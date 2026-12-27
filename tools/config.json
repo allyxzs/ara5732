@@ -1,0 +1,33 @@
+{
+ "n": 5732,
+ "name": "Personal Backup Chronicler",
+ "function": "personal backup chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#6930c3",
+ "layout": "letter",
+ "port": 57320,
+ "defaults": [
+  36.0,
+  9.0,
+  3.0,
+  7.0
+ ],
+ "result": [
+  27.0,
+  3.86,
+  30.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (personal backup copies)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 44 a34 34 0 0 1 58-16 l8 8 M92 76 a34 34 0 0 1-58 16 l-8-8\" fill=\"none\" stroke=\"#6930c3\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M94 22 v16 H78 M26 98 V82 h16\" fill=\"none\" stroke=\"#6930c3\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"60\" r=\"8\" fill=\"#6930c3\"/></svg>"
+}
